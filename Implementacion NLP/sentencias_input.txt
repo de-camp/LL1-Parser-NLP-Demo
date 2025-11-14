@@ -1,0 +1,11 @@
+declarar x.
+declarar x = 3.
+asignar 2 a variable_x.
+declarar variable_y y asignar 3.
+sumar 2 y 3 y guardar el resultado en variable_x.
+muestra el valor de x en pantalla.
+Si x es mayor que 5, entonces muestra el valor de x en pantalla.
+Si variable_x es mayor que 5, entonces muestra el valor de variable_x en pantalla.
+repite 3 veces, usando variable_i como contador.
+multiplicar variable_x por 2 y guardar en variable_a.
+
